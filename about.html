@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About JelajahNusa — JelajahNusa</title>
+  <meta name="description" content="Kenali JelajahNusa: platform eksplorasi destinasi wisata Indonesia yang ringan tanpa backend. Baca visi, misi, alasan menggunakan, dan statistik destinasi.">
+  <meta name="theme-color" content="#164E43">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JelajahNusa">
+  <meta property="og:title" content="About JelajahNusa — JelajahNusa">
+  <meta property="og:description" content="Platform eksplorasi destinasi wisata Indonesia: ringan, cepat, dan tanpa backend.">
+  <meta property="og:image" content="assets/images/hero.jpg">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="JelajahNusa — Beranda">
+        <span>Jelajah<em>Nusa</em></span>
+      </a>
+      <nav class="nav__links" aria-label="Navigasi utama">
+        <a class="nav__link" data-nav="home" href="index.html">Home</a>
+        <a class="nav__link" data-nav="explore" href="explore.html">Explore</a>
+        <a class="nav__link" data-nav="destinations" href="index.html#destinations">Destinations</a>
+        <a class="nav__link" data-nav="favorites" href="favorites.html">Favorites</a>
+        <a class="nav__link" data-nav="about" href="about.html">About</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="nav__icon-btn" id="navSearchBtn" type="button" aria-label="Buka pencarian destinasi" aria-expanded="false" aria-controls="navSearch">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Navigasi mobile">
+      <a data-nav="home" href="index.html">Home <span aria-hidden="true">&rarr;</span></a>
+      <a data-nav="explore" href="explore.html">Explore <span aria-hidden="true">&rarr;</span></a>
+      <a data-nav="destinations" href="index.html#destinations">Destinations <span aria-hidden="true">&rarr;</span></a>
+      <a data-nav="favorites" href="favorites.html">Favorites <span aria-hidden="true">&rarr;</span></a>
+      <a data-nav="about" href="about.html">About <span aria-hidden="true">&rarr;</span></a>
+    </nav>
+  </div>
+
+  <div class="nav-search" id="navSearch" aria-hidden="true">
+    <div class="nav-search__panel" role="dialog" aria-modal="true" aria-label="Pencarian destinasi">
+      <form class="nav-search__form" id="navSearchForm" role="search" autocomplete="off">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <label class="visually-hidden" for="navSearchInput">Cari destinasi</label>
+        <input id="navSearchInput" name="q" type="search" placeholder="Cari destinasi, kota, atau kategori..." autocomplete="off">
+        <button class="search-clear" type="button" data-clear-target="navSearchInput" aria-label="Hapus kata kunci pencarian" hidden><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <button class="btn btn--dark btn--sm" type="submit">Cari</button>
+        <button class="nav__icon-btn" type="button" data-close-search aria-label="Tutup pencarian">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </form>
+      <div class="search-suggest" id="navSuggestions" hidden></div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <h1>Kenali JelajahNusa.</h1>
+        <p>Platform eksplorasi destinasi wisata Indonesia yang ringan, cepat, dan sepenuhnya berjalan di browser tanpa backend maupun database.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-label="Statistik JelajahNusa">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <strong data-stat="destinations">12</strong>
+            <span>Destinasi wisata terkurasi dari data aktual</span>
+          </div>
+          <div class="stat-card reveal" style="--reveal-delay:60ms">
+            <strong data-stat="provinces">8</strong>
+            <span>Provinsi di seluruh Indonesia</span>
+          </div>
+          <div class="stat-card reveal" style="--reveal-delay:120ms">
+            <strong data-stat="categories">6</strong>
+            <span>Kategori wisata utama</span>
+          </div>
+          <div class="stat-card reveal" style="--reveal-delay:180ms">
+            <strong>100%</strong>
+            <span>Berjalan di browser tanpa akun</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface" aria-label="Tentang, visi, misi, dan alasan">
+      <div class="container">
+        <div class="prose-grid">
+          <article class="prose-card reveal">
+            <h2>Inspirasi perjalanan dalam satu tempat.</h2>
+            <p>JelajahNusa lahir dari kebutuhan sederhana: banyak calon wisatawan kesulitan menemukan informasi destinasi karena tersebar di berbagai platform. JelajahNusa merangkum destinasi wisata Indonesia ke dalam katalog yang rapi, dengan pencarian dan filter yang memudahkan eksplorasi.</p>
+            <p>Seluruh informasi destinasi disimpan dalam file JavaScript statis, sedangkan favorit pengguna disimpan menggunakan LocalStorage di browser. Tidak ada akun, tidak ada pelacakan, dan tidak ada server yang perlu dijalankan.</p>
+          </article>
+
+          <article class="prose-card reveal" style="--reveal-delay:80ms">
+            <h2>Agar siapa pun bisa menjelajah Nusantara.</h2>
+            <p><strong>Visi:</strong> menjadi pintu masuk inspirasi perjalanan bagi wisatawan domestik untuk mengenal dan mencintai destinasi Indonesia.</p>
+            <ul class="prose-list">
+              <li><span class="prose-list__num" aria-hidden="true">1</span><span>Menyediakan katalog destinasi wisata Indonesia yang informatif dan mudah dijelajahi.</span></li>
+              <li><span class="prose-list__num" aria-hidden="true">2</span><span>Membantu pengguna menemukan wisata berdasarkan kategori, lokasi, dan popularitas.</span></li>
+              <li><span class="prose-list__num" aria-hidden="true">3</span><span>Menghadirkan pengalaman visual melalui fotografi berkualitas dan desain yang bersih.</span></li>
+              <li><span class="prose-list__num" aria-hidden="true">4</span><span>Menjaga informasi tetap jujur: data yang belum diverifikasi tidak ditampilkan.</span></li>
+            </ul>
+          </article>
+
+          <article class="prose-card reveal">
+            <h2>Dirancang untuk petualang muda.</h2>
+            <ul class="prose-list">
+              <li><span class="prose-list__num" aria-hidden="true">1</span><span><strong>Ringan dan cepat.</strong> Website statis yang langsung terbuka tanpa proses login.</span></li>
+              <li><span class="prose-list__num" aria-hidden="true">2</span><span><strong>Pencarian real-time.</strong> Cari berdasarkan nama tempat, kota, provinsi, atau kategori.</span></li>
+              <li><span class="prose-list__num" aria-hidden="true">3</span><span><strong>Filter lengkap.</strong> Saring berdasarkan kategori, lokasi, serta urutkan menurut nama atau popularitas.</span></li>
+              <li><span class="prose-list__num" aria-hidden="true">4</span><span><strong>Favorit tersimpan.</strong> Tandai destinasi impianmu dan temukan kembali di halaman Favorites.</span></li>
+              <li><span class="prose-list__num" aria-hidden="true">5</span><span><strong>Responsif.</strong> Nyaman digunakan di desktop, tablet, maupun ponsel.</span></li>
+            </ul>
+          </article>
+
+          <article class="prose-card reveal" style="--reveal-delay:80ms">
+            <h2>Transparan mengenai isi situs.</h2>
+            <p>Data destinasi dikelola secara manual di <code>js/data.js</code>. Setiap destinasi memuat lokasi, kategori, deskripsi, daya tarik utama, aktivitas, tips berkunjung, dan tautan Google Maps.</p>
+            <p>Foto destinasi berasal dari Wikimedia Commons dan telah disesuaikan dengan tempatnya. Harga tiket dan jam operasional yang belum diverifikasi tidak dicantumkan secara angka, dan halaman detail akan menampilkan keterangan bahwa informasi tersebut belum tersedia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-label="Mulai menjelajah">
+      <div class="container">
+        <div class="about-cta reveal">
+          <div>
+            <h2>Siap merencanakan perjalanan berikutnya?</h2>
+            <p>Jelajahi katalog destinasi, saring sesuai seleramu, dan simpan destinasi favorit untuk perjalanan mendatang.</p>
+          </div>
+          <div class="hero__actions" style="margin-bottom:0">
+            <a class="btn btn--primary" href="explore.html">Explore Destinations</a>
+            <a class="btn btn--light" href="favorites.html">Lihat Favorit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="JelajahNusa — Beranda">
+            <span>Jelajah<em>Nusa</em></span>
+          </a>
+          <p>Discover Indonesia, One Journey at a Time. Platform eksplorasi destinasi wisata Indonesia yang memudahkan kamu menemukan tempat menarik untuk dikunjungi.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore</a></li>
+            <li><a href="index.html#destinations">Destinations</a></li>
+            <li><a href="favorites.html">Favorites</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Kategori</h3>
+          <ul>
+            <li><a href="explore.html?category=pantai">Pantai</a></li>
+            <li><a href="explore.html?category=pegunungan">Pegunungan</a></li>
+            <li><a href="explore.html?category=budaya">Budaya</a></li>
+            <li><a href="explore.html?category=air-terjun">Air Terjun</a></li>
+            <li><a href="explore.html?category=pulau">Pulau</a></li>
+            <li><a href="explore.html?category=wisata-alam">Wisata Alam</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col--social">
+          <h3>Media Sosial</h3>
+          <p style="font-size:.9rem;color:rgba(255,255,255,.68);max-width:260px">Bagikan inspirasimu dan ikuti perjalanan JelajahNusa.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram JelajahNusa (membuka situs eksternal)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube JelajahNusa (membuka situs eksternal)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3V9z" fill="currentColor"/></svg>
+            </a>
+            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X JelajahNusa (membuka situs eksternal)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok JelajahNusa (membuka situs eksternal)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10a4 4 0 1 1-4-4M14 4c.5 2.6 2.2 4.2 5 4.5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> JelajahNusa. Seluruh hak cipta dilindungi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/favorites.js" defer></script>
+  <script src="js/search.js" defer></script>
+  <script src="js/explore.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
